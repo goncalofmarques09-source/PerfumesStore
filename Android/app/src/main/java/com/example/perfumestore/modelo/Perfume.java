@@ -1,26 +1,71 @@
+
 package com.example.perfumestore.modelo;
 
-import android.os.Bundle;
+public class Perfume {
 
-import androidx.activity.EdgeToEdge;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
+    private int id;
+    private String nome;
+    private String marca;
+    private String descricao;
+    private double preco;
+    private int volume;
 
-import com.example.perfumestore.R;
+    public Perfume(int id, String nome, String marca,
+                   String descricao, double preco, int volume) {
 
-public class Perfume extends AppCompatActivity {
+        this.id = id;
+        this.nome = nome;
+        this.marca = marca;
+        this.descricao = descricao;
+        this.preco = preco;
+        this.volume = volume;
+    }
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
-        setContentView(R.layout.activity_perfumes);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+    public int getId() {
+        return id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public double getPreco() {
+        return preco;
+    }
+
+    public int getVolume() {
+        return volume;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public void setPreco(double preco) {
+        this.preco = preco;
+    }
+
+    public void setVolume(int volume) {
+        this.volume = volume;
     }
 }
