@@ -1,11 +1,39 @@
+
 # Android Studio
 .gradle/
 .idea/
 **/build/
-
-# Configuracoes locais
 local.properties
+
+# Yii2 - Dependencias
+API/vendor/
+
+# Yii2 - Ficheiros temporarios
+API/backend/runtime/
+API/frontend/runtime/
+API/console/runtime/
+
+# Yii2 - Assets gerados
+API/backend/web/assets/
+API/frontend/web/assets/
+
+# Configuracoes locais e credenciais
+API/common/config/main-local.php
+API/backend/config/main-local.php
+API/frontend/config/main-local.php
+API/console/config/main-local.php
 
 # Ficheiros do sistema
 .DS_Store
 Thumbs.db
+
+# Configuracoes locais dos ambientes Yii2
+API/environments/dev/backend/config/*-local.php
+API/environments/dev/common/config/*-local.php
+API/environments/dev/console/config/*-local.php
+API/environments/dev/frontend/config/*-local.php
+
+API/environments/prod/backend/config/*-local.php
+API/environments/prod/common/config/*-local.php
+API/environments/prod/console/config/*-local.php
+API/environments/prod/frontend/config/*-local.php
